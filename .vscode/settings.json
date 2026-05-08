@@ -1,0 +1,6 @@
+{
+  "playwright.env": {
+    "ENV": "qa",
+    "CI": "true"
+  }
+}
